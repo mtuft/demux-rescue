@@ -1,0 +1,22 @@
+# NEVER commit Platform or patient-derived data
+data/
+results/
+*.h5ad
+*.h5
+*.bam
+*.bai
+*.cram
+*.vcf
+*.vcf.gz
+*.loom
+*.rds
+*.csv.gz
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
